@@ -1,0 +1,38 @@
+{
+  "name": "yq-design-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "storybook dev -p 6006",
+    "tokens": "node tokens/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node tokens/build.mjs --check && node --test \"tests/*.test.mjs\" && npm run typecheck",
+    "build": "node tokens/build.mjs && storybook build -o storybook-static"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.96.0",
+    "radix-ui": "^1.9.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwind-merge": "^3.7.3"
+  },
+  "devDependencies": {
+    "@fontsource-variable/noto-sans-sc": "^5.3.2",
+    "@storybook/addon-a11y": "^11.1.0",
+    "@storybook/addon-docs": "^11.1.0",
+    "@storybook/react-vite": "^11.1.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "storybook": "^11.1.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  }
+}

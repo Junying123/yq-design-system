@@ -1,0 +1,21 @@
+import { Meta } from "@storybook/addon-docs/blocks"
+
+<Meta title="Start here" />
+
+# YQ design system
+
+One look for everything Yi Quan Trading Enterprise shows a buyer: website, social media, documents, decks and email. Navy carries the message, gold is a small accent, and the YQ mark signs it.
+
+## What to use
+
+- **A web page:** `styles/index.css` and the React components in `components/`.
+- **A page in another tool:** `tokens/dist/tokens.css` for the CSS variables.
+- **A PDF, email or script:** `tokens/dist/tokens.json` for the plain values.
+- **A social post:** the Social post component, or its colours, type and logo in your design tool.
+- **A document or deck:** the formal logo, Outfit, navy headings and one gold rule.
+
+## Change something
+
+1. Edit `tokens/tokens.json`. It is the only place where a colour, size or space is set.
+2. Run `npm run tokens`, then `npm test`.
+3. Run `npm run dev` and look at the pages here before you commit.

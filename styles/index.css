@@ -1,0 +1,15 @@
+/* Import this one file to get the YQ fonts, tokens, Tailwind theme and component styles. */
+@layer theme, base, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities) source(none);
+@source "../components";
+@import "./theme.css";
+@import "../tokens/dist/tokens.css";
+@import "./components.css";
+
+@font-face {
+  font-family: Outfit;
+  src: url("../fonts/outfit-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
