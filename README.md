@@ -37,7 +37,7 @@ Then open http://localhost:6006. You need Node.js 22 or newer.
 
 ## Publish the pages
 
-`.github/workflows/pages.yml` tests every push to `main` and puts the pages on GitHub Pages. Turn it on once in **Settings > Pages > Source > GitHub Actions**.
+The pages are hosted on Vercel. Import this repository in Vercel once; `vercel.json` holds the build settings, and every push to `main` then updates the site. GitHub Actions tests each push and pull request.
 
 ## Rights
 
