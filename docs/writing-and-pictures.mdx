@@ -1,28 +1,30 @@
 import { Meta } from "@storybook/addon-docs/blocks"
+import { DoDont, PageHeader, Section, Steps } from "./blocks"
 
 <Meta title="Writing and pictures" />
 
-# Writing and pictures
+<PageHeader eyebrow="Voice" title="Writing and pictures">Direct, short sentences in plain trade language. We speak as "we" to "you".</PageHeader>
 
-## Words
+<Section title="Words">
+  <DoDont
+    yes={["Say what to send: product, grade, quantity, destination port and timing.", "State only facts approved for that piece."]}
+    no={["Guess prices, stock, origin, standards, certificates or client names.", "Use emoji."]}
+  />
+</Section>
 
-- Write direct, short sentences in plain trade language. Speak as "we" to "you".
-- Say what to send: product, grade, quantity, destination port and timing.
-- State only facts that have been approved for that piece. This covers prices, stock, origin, standards, certificates and client names.
-- Do not use emoji.
+<Section title="Photos">
+  <DoDont
+    yes={["Show real commodities, ports and cargo in natural colour.", "Say when a photo is for reference only."]}
+    no={["Use a photo unless its licence covers that channel."]}
+  />
+</Section>
 
-## Photos
+<Section title="Social posts">
+  <Steps items={[
+    ["One idea", "Two to six short lines."],
+    ["One background", "Navy or cream, with one gold rule."],
+    ["Sign it", "Logo at the bottom left. For the LinkedIn profile picture use logos/yq-icon-400.png."],
+  ]} />
+</Section>
 
-- Show real commodities, ports and cargo, in natural colour.
-- Use a photo only when its licence covers that channel.
-- Say when a photo is for reference only.
-
-## Icons
-
-Use [Lucide](https://lucide.dev) line icons with a 1.8 stroke, in navy or white.
-
-## Social posts
-
-- One idea in each post, with two to six short lines.
-- Use a navy or cream background, one gold rule, and the logo at the bottom left.
-- Use `logos/yq-icon-400.png` as the LinkedIn profile picture.
+Icons are [Lucide](https://lucide.dev) line icons with a 1.8 stroke, in navy or white.

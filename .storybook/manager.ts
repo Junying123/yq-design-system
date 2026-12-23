@@ -1,4 +1,7 @@
 import { addons } from "storybook/manager-api"
-import theme from "./theme"
+import { manager } from "./theme"
 
-addons.setConfig({ theme })
+addons.setConfig({
+  theme: manager,
+  sidebar: { showRoots: true },
+})

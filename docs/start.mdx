@@ -1,21 +1,22 @@
 import { Meta } from "@storybook/addon-docs/blocks"
+import { Hero, PageCards, Section, Steps, UseCards } from "./blocks"
 
 <Meta title="Start here" />
 
-# YQ design system
+<Hero />
 
-One look for everything Yi Quan Trading Enterprise shows a buyer: website, social media, documents, decks and email. Navy carries the message, gold is a small accent, and the YQ mark signs it.
+<Section title="Explore">
+  <PageCards />
+</Section>
 
-## What to use
+<Section title="What to use" note="Pick what you are making and take the matching piece.">
+  <UseCards />
+</Section>
 
-- **A web page:** `styles/index.css` and the React components in `components/`.
-- **A page in another tool:** `tokens/dist/tokens.css` for the CSS variables.
-- **A PDF, email or script:** `tokens/dist/tokens.json` for the plain values.
-- **A social post:** the Social post component, or its colours, type and logo in your design tool.
-- **A document or deck:** the formal logo, Outfit, navy headings and one gold rule.
-
-## Change something
-
-1. Edit `tokens/tokens.json`. It is the only place where a colour, size or space is set.
-2. Run `npm run tokens`, then `npm test`.
-3. Run `npm run dev` and look at the pages here before you commit.
+<Section title="Change something">
+  <Steps items={[
+    ["Edit one file", "tokens/tokens.json is the only place where a colour, size or space is set."],
+    ["Rebuild and test", "Run npm run tokens, then npm test."],
+    ["Look, then commit", "Run npm run dev and check the pages here."],
+  ]} />
+</Section>

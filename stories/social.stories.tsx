@@ -9,7 +9,7 @@ const meta = {
     points: ["You share grade, quantity, port and timing.", "We send you a formal offer.", "Both sides confirm and sign a contract."],
   },
   parameters: { layout: "fullscreen", docs: { description: { component: "A 1080 × 1080px text graphic. Change the words in the controls below." }, story: { inline: true } } },
-  decorators: [(Story, context) => (context.viewMode === "docs" ? <div style={{ zoom: 0.45 }}><Story /></div> : <Story />)],
+  decorators: [(Story, context) => (context.viewMode === "docs" ? <div style={{ zoom: 0.45, width: 1080, margin: "0 auto" }}><Story /></div> : <Story />)],
 } satisfies Meta<typeof SocialPost>
 export default meta
 type Story = StoryObj<typeof meta>

@@ -1,23 +1,36 @@
 import { Meta } from "@storybook/addon-docs/blocks"
-import { Logos } from "./blocks"
+import { DoDont, Logos, PageHeader, Section } from "./blocks"
 
 <Meta title="Logo" />
 
-# Logo
+<PageHeader eyebrow="Identity" title="Logo">The YQ mark signs everything we send out. Download the file you need, or find PNG copies in the logos folder.</PageHeader>
 
-<Logos names={[
-  ["yq-logo-color", "Everyday logo on white or cream"],
-  ["yq-logo-on-navy", "Everyday logo on navy or a dark photo"],
-  ["yq-logo-formal-color", "Letterheads, quotes, contracts, profiles"],
-  ["yq-logo-formal-on-navy", "Formal logo on navy"],
-  ["yq-mark-color", "The letters alone, for small spaces"],
-  ["yq-icon-square", "Profile pictures and app icons"],
-  ["yq-logo-navy", "One ink: stamps and single-colour print"],
-  ["yq-logo-white", "One ink on a dark background"],
-]} />
+<Section title="Everyday">
+  <Logos names={[
+    ["yq-logo-color", "On white or cream"],
+    ["yq-logo-on-navy", "On navy or a dark photo"],
+    ["yq-mark-color", "Small spaces"],
+    ["yq-icon-square", "Profile pictures and app icons"],
+  ]} />
+</Section>
 
-Every file is in the `logos/` folder as SVG, with PNG copies of the main ones.
+<Section title="Formal" note="For letterheads, quotes, contracts and company profiles.">
+  <Logos names={[
+    ["yq-logo-formal-color", "Formal, on white"],
+    ["yq-logo-formal-on-navy", "Formal, on navy"],
+  ]} />
+</Section>
 
-- Keep clear space around the logo equal to half the height of the mark.
-- Do not show the full logo under 120px wide. Use the mark or the square icon instead.
-- Do not recolour, stretch, outline or add a shadow.
+<Section title="One ink" note="For stamps, watermarks and single-colour print.">
+  <Logos names={[
+    ["yq-logo-navy", "Navy ink"],
+    ["yq-logo-white", "White, on dark"],
+  ]} />
+</Section>
+
+<Section title="Care">
+  <DoDont
+    yes={["Keep clear space around it equal to half the height of the mark.", "Use the mark or square icon below 120px wide."]}
+    no={["Recolour or stretch it.", "Outline it or add a shadow."]}
+  />
+</Section>

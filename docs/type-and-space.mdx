@@ -1,28 +1,26 @@
 import { Meta } from "@storybook/addon-docs/blocks"
-import { Tokens } from "./blocks"
+import { PageHeader, Scale, Section, Specimens, TypeScale } from "./blocks"
 
 <Meta title="Type and space" />
 
-# Type and space
+<PageHeader eyebrow="Foundations" title="Type and space">Two free typefaces, one clear scale and an 8px rhythm.</PageHeader>
 
-Outfit is the typeface for English and Indonesian. Chinese uses Noto Sans SC. Both are free under the SIL Open Font License.
+<Section title="Typefaces" note="Both are free under the SIL Open Font License.">
+  <Specimens />
+</Section>
 
-<p className="yq-zh sb-unstyled" lang="zh-CN">奕全贸易企业有限公司</p>
+<Section title="Type sizes" note="One large heading on each page. Headings are sentence case, weight 600, with tight spacing.">
+  <TypeScale />
+</Section>
 
-## Type sizes
+<Section title="Space">
+  <Scale group="space" prefix="yq-space" kind="space" />
+</Section>
 
-Use one large heading for each page. Headings are sentence case, weight 600, with tight spacing.
+<Section title="Corners">
+  <Scale group="radius" prefix="yq-radius" kind="radius" />
+</Section>
 
-<Tokens group="font.size" prefix="yq-text" sample="text" />
-
-## Space
-
-<Tokens group="space" prefix="yq-space" sample="size" />
-
-## Corners
-
-<Tokens group="radius" prefix="yq-radius" sample="radius" />
-
-## Shadows
-
-<Tokens group="shadow" prefix="yq-shadow" sample="shadow" />
+<Section title="Shadows">
+  <Scale group="shadow" prefix="yq-shadow" kind="shadow" />
+</Section>
