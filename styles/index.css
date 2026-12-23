@@ -6,6 +6,7 @@
 @import "./theme.css";
 @import "../tokens/dist/tokens.css";
 @import "./components.css";
+@import "./blocks.css";
 
 @font-face {
   font-family: Outfit;

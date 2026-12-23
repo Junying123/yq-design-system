@@ -20,6 +20,8 @@ Then open http://localhost:6006. You need Node.js 22 or newer.
 | `logos/` | The YQ logo as SVG and PNG |
 | `fonts/` | Outfit |
 | `components/` | React components, including the social post |
+| `components/blocks/` | The website's page blocks: header, footer, heroes, cards, forms, blog. Wrap them in `<Site>` |
+| `styles/blocks.css` | The website's styles for those blocks, scoped to `.yq-site` |
 | `styles/index.css` | One import for fonts, tokens and component styles. Needs Tailwind CSS 4. |
 | `docs/`, `stories/` | The pages you see in Storybook |
 
@@ -33,7 +35,9 @@ Then open http://localhost:6006. You need Node.js 22 or newer.
 
 - **CSS:** import `tokens/dist/tokens.css` and write `var(--yq-color-navy)`.
 - **Scripts, PDFs, email:** read `tokens/dist/tokens.json`.
-- **React:** import `styles/index.css` once, then use the components from `components/`.
+- **React:** import `styles/index.css` once, then use the components from `components/`. For a whole page, put the blocks inside `<Site>` (`<Site home>` for the home page header).
+
+The block stories use drawn placeholder pictures and made-up contact details, because this repository is public. Pass the real ones in from the website.
 
 ## Publish the pages
 

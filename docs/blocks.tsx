@@ -50,14 +50,16 @@ const pages = [
   ["Writing and pictures", "writing-and-pictures", "How we sound and what we show"],
   ["Components", "components-button", "Buttons, fields, cards and more"],
   ["Social post", "social-social-post", "A square graphic you can edit"],
+  ["Page blocks", "blocks-header-and-footer--header", "Header, heroes, cards, forms and blog blocks"],
+  ["Whole pages", "pages--home", "Home, product and quote pages put together"],
 ]
 
 export function PageCards() {
   return (
     <nav className="yq-grid" aria-label="Sections">
       {pages.map(([title, id, text], i) => (
-        <a key={id} className="yq-tile yq-link" href={`./?path=/docs/${id}--docs`} target="_top">
-          <span className="yq-number">0{i + 1}</span>
+        <a key={id} className="yq-tile yq-link" href={id.includes("--") ? `./?path=/story/${id}` : `./?path=/docs/${id}--docs`} target="_top">
+          <span className="yq-number">{String(i + 1).padStart(2, "0")}</span>
           <strong>{title}</strong>
           <span>{text}</span>
           <ArrowUpRight aria-hidden="true" size={20} />
@@ -68,7 +70,7 @@ export function PageCards() {
 }
 
 const uses = [
-  [Globe, "A web page", "styles/index.css and the React components in components/."],
+  [Globe, "A web page", "styles/index.css, then the components and page blocks in components/."],
   [FileText, "A page in another tool", "The CSS variables in tokens/dist/tokens.css."],
   [Mail, "A PDF, email or script", "The plain values in tokens/dist/tokens.json."],
   [Megaphone, "A social post", "The Social post component, or its colours, type and logo in your design tool."],

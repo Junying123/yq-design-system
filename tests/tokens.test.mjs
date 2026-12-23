@@ -6,12 +6,12 @@ import {readFileSync, readdirSync} from "node:fs";
 const tokens = JSON.parse(readFileSync("tokens/dist/tokens.json", "utf8"));
 
 test("components.css and the components use tokens instead of raw hex colours", () => {
-  const files = [...readdirSync("components").filter((f) => f.endsWith(".tsx")).map((f) => "components/" + f), "styles/components.css"];
+  const files = [...readdirSync("components").filter((f) => f.endsWith(".tsx")).map((f) => "components/" + f), "styles/components.css", "styles/blocks.css", ...readdirSync("components/blocks").map((f) => "components/blocks/" + f)];
   for (const file of files) assert.deepEqual(readFileSync(file, "utf8").match(/#[0-9a-f]{3,8}\b/gi) ?? [], [], file);
 });
 
 test("every --yq-* variable used in CSS is defined", () => {
-  const css = readFileSync("styles/components.css", "utf8") + readFileSync("docs/docs.css", "utf8");
+  const css = ["styles/components.css", "styles/blocks.css", "docs/docs.css"].map((f) => readFileSync(f, "utf8")).join("");
   const used = [...new Set([...css.matchAll(/var\(--(yq-[a-z0-9-]+)/g)].map((m) => m[1]))];
   assert.deepEqual(used.filter((name) => !(name in tokens)), []);
 });

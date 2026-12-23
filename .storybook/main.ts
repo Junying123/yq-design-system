@@ -6,7 +6,7 @@ const config: StorybookConfig = {
   addons: ["@storybook/addon-docs", "@storybook/addon-a11y"],
   framework: "@storybook/react-vite",
   staticDirs: [{ from: "../logos", to: "/logos" }, { from: "../fonts", to: "/fonts" }],
-  storySorts: [{ order: ["Start here", "Logo", "Colour", "Type and space", "Writing and pictures", "Components", "Social"] }],
+  storySorts: [{ order: ["Start here", "Logo", "Colour", "Type and space", "Writing and pictures", "Components", "Blocks", "Pages", "Social"] }],
   core: { disableTelemetry: true },
   viteFinal: (config) => ({ ...config, plugins: [...(config.plugins ?? []), tailwindcss()] }),
 }
