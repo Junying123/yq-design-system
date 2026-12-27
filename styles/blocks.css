@@ -1412,7 +1412,7 @@ to{opacity:1;transform:translateY(0)}}
 .yq-site .consent-btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 @media(min-width:768px) and (max-height:900px){
   .yq-site.yq-site .hero h1{font-size:clamp(46px,min(8.4vw,12svh),148px)}
-  .yq-site.yq-site .hero-copy{align-self:start}
+  .yq-site.yq-site .hero-copy{align-self:end}
   .yq-site.yq-site .hero-content{padding-top:136px}
   .yq-site.yq-site .hero-kicker{margin-bottom:16px}
 }
@@ -1642,3 +1642,9 @@ to{opacity:1;transform:translateY(0)}}
 .yq-site .footer .brand img{height:56px}
 @media(max-width:767px){.yq-site .header .brand img{height:32px}.yq-site .footer .brand img{height:48px}}
 @media(max-width:359px){.yq-site .header .brand img{height:26px}}
+
+/* Navbar logo: centre it vertically (no inline baseline gap) and balance the left inset with the pill's curve. */
+.yq-site .header .nav-shell>span:first-child,.yq-site .header .brand{display:flex;align-items:center}
+@media(min-width:1024px){.yq-site .header .header-inner,.yq-site.home-page .header .header-inner,.yq-site:not(.home-page) .header .header-inner{padding-left:24px}}
+@media(min-width:768px) and (max-width:1099px){.yq-site .header .brand img{height:32px}}
+@media(min-width:768px) and (max-width:899px){.yq-site .header .brand img{height:28px}}
