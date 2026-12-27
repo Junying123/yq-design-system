@@ -17,7 +17,7 @@ export function Hero() {
       <h1>One look for everything we show a buyer.</h1>
       <p className="yq-hero-lead">The logo, colours, type, components and rules for our website, social media, documents, decks and email.</p>
       <div className="yq-strip" aria-hidden="true">
-        {["navy-hover", "gold", "gold-light", "cream", "frost", "forest", "orange"].map((c) => <span key={c} style={{ background: values[`yq-color-${c}`] }} />)}
+        {["navy-hover", "gold", "gold-light", "cream", "frost", "gold-dark"].map((c) => <span key={c} style={{ background: values[`yq-color-${c}`] }} />)}
       </div>
     </header>
   )
@@ -127,7 +127,7 @@ function Swatch({ name, token }: { name: string; token: Node }) {
 
 export function Palette() {
   const all = entries("color.palette")
-  const rest: (typeof families)[number] = ["Category and status", "Forest marks agriculture and orange marks sulphur. Red and green mean error and success, always with words.", (k) => !families.some(([, , match]) => match(k))]
+  const rest: (typeof families)[number] = ["Category and status", "Product categories are marked in dark gold. Red and green mean error and success, always with words.", (k) => !families.some(([, , match]) => match(k))]
   return (
     <>
       {[...families, rest].map(([title, note, match]) => (
