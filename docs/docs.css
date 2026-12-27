@@ -75,7 +75,7 @@ a.yq-link svg { position: absolute; top: 22px; right: 22px; color: var(--yq-colo
 .yq-tile ul { display: grid; gap: 10px; margin: 4px 0 0; padding: 0; list-style: none; }
 .yq-tile li { display: grid; grid-template-columns: 18px 1fr; gap: 10px; margin: 0; }
 .yq-tile li svg { margin-top: 2px; }
-.yq-do { border-top: 4px solid var(--yq-color-forest); }
+.yq-do { border-top: 4px solid var(--yq-color-green); }
 .yq-do svg { color: var(--yq-color-green); }
 .yq-dont { border-top: 4px solid var(--yq-color-red); }
 .yq-dont svg { color: var(--yq-color-red); }

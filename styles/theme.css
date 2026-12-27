@@ -33,8 +33,6 @@
   --color-yq-gold-bright: #e8c580;
   --color-yq-gold-light: #d8c392;
   --color-yq-gold-dark: #8a672e;
-  --color-yq-forest: #2e5a44;
-  --color-yq-orange: #d96b27;
   --color-yq-red: #9c2d2d;
   --color-yq-red-dark: #8b2020;
   --color-yq-red-wash: #fff7f7;
@@ -52,6 +50,7 @@
   --radius-yq-md: 8px;
   --radius-yq-lg: 12px;
   --radius-yq-xl: 16px;
+  --radius-yq-card: 18px;
   --radius-yq-2xl: 20px;
   --radius-yq-pill: 999px;
   --radius-yq-round: 50%;

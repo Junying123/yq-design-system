@@ -10,7 +10,8 @@ import { Chevron, type Link } from "./shared"
 export type NavItem = Link & { items?: Link[] }
 export type Language = { short: string; name: string; flag: string; href: string; current?: boolean }
 
-const Brand = ({ href }: { href: string }) => <a className="brand" href={href}><span>YI QUAN</span> <small>TRADING ENTERPRISE</small></a>
+const logo = new URL("../../logos/yq-logo-on-navy.svg", import.meta.url).href
+const Brand = ({ href }: { href: string }) => <a className="brand" href={href}><img src={logo} alt="Yi Quan Trading Enterprise" width={1052} height={237} /></a>
 
 /** The floating navy pill. On a phone it folds into a Menu button. */
 export function SiteHeader({ nav, languages = [], action, current, home = "#" }: {
